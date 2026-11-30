@@ -1,5 +1,5 @@
 import OSU from "../assets/OSU.png";
-import { Check, CalendarClock, CircleDashed } from "lucide-react";
+import { Check, CalendarDays, CircleDashed } from "lucide-react";
 import { cn } from "../lib/utils";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
@@ -124,7 +124,7 @@ const EducationSection = () => {
 
               <div className="flex flex-row flex-wrap gap-3 md:flex-col md:items-end">
                 <span className="chip text-sm">
-                  <CalendarClock className="size-3.5" />
+                  <CalendarDays className="size-3.5" />
                   Expected Dec 2026
                 </span>
                 <span className="inline-flex items-center gap-1 rounded-full bg-primary px-4 py-1.5 text-sm font-semibold text-primary-foreground">
