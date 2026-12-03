@@ -8,7 +8,7 @@ import GitHubWhite from "../projects/github_white.svg";
 import Robot from "../projects/Robot.jpg";
 import SpotifyLogo from "../projects/Spotify Logo.webp";
 import MarketPrediction from "../projects/Market Prediction.jpg";
-import FitLog from "../projects/FitLog.jpg";
+import Archive from "../projects/Archive.png";
 import DamageDetector from "../projects/DamageDetector.png";
 import Gallery from "../projects/Gallery.jpg";
 import Disco from "../projects/Disco.png";
@@ -49,13 +49,13 @@ const projects = [
   },
   {
     id: 4,
-    name: "FitLog - Outfit Logging Web App",
+    name: "Archive - Outfit Logging Web App",
     description:
       "Social media platform that allows users to post worn outfits, interact with other users/posts, and plan future outfits.",
     details: "",
-    image: FitLog,
+    image: Archive,
     tags: ["React", "HTML", "CSS", "TypeScript", "Firebase"],
-    githubURL: "https://github.com/adbhati05/Web-Apps/tree/main/CRUDApp",
+    githubURL: "https://github.com/adbhati05/Web-Apps/tree/main/Archive",
   },
   {
     id: 5,
