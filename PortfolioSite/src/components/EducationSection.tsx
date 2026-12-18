@@ -81,17 +81,17 @@ const course = [
   {
     name: "CSE 5524 - Computer Vision",
     topic: "CV & CNN Concepts",
-    status: "In-Progress",
+    status: "Completed",
   },
   {
     name: "CSE 5525 - Speech & Lang Proc",
     topic: "NLP Concepts",
-    status: "In-Progress",
+    status: "Completed",
   },
   {
     name: "CSE 5914 - AI Capstone",
     topic: "Knowledge Systems",
-    status: "In-Progress",
+    status: "Completed",
   }
 ];
 
@@ -130,7 +130,7 @@ const EducationSection = () => {
                 <span className="inline-flex items-center gap-1 rounded-full bg-primary px-4 py-1.5 text-sm font-semibold text-primary-foreground">
                   GPA:
                   {/* The GPA counts up from 0 once the card scrolls into view. */}
-                  <CountUp value={3.43} decimals={2} />
+                  <CountUp value={3.502} decimals={2} />
                 </span>
               </div>
             </div>

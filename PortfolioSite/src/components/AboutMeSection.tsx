@@ -1,5 +1,4 @@
 import Headshot from "../assets/Headshot.jpg";
-import Resume from "../assets/Resume - Aditya Bhati.pdf";
 import { ArrowUpRight, FileText } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
@@ -68,7 +67,7 @@ const AboutMeSection = () => {
                 <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
 
-              <a href={Resume} className="mono-button-outline" target="_blank" rel="noopener noreferrer">
+              <a href="/Aditya-Bhati-Resume.pdf" className="mono-button-outline" target="_blank" rel="noopener noreferrer">
                 <FileText className="size-4" />
                 My Resume
               </a>
