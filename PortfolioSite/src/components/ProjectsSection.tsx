@@ -12,6 +12,7 @@ import Archive from "../projects/Archive.png";
 import DamageDetector from "../projects/DamageDetector.png";
 import Gallery from "../projects/Gallery.jpg";
 import Disco from "../projects/Disco.png";
+import CiteColumbus from "../projects/CiteColumbus.png";
 
 // TO-DO: Add details for each project later, don't make them exposed fully upon loading the page, have a "READ MORE" button or something similar. You can deploy the site for now, and come back to this when you have an idea of how to go into more detail for each project.
 
@@ -54,7 +55,7 @@ const projects = [
       "Social media platform that allows users to post worn outfits, interact with other users/posts, and plan future outfits.",
     details: "",
     image: Archive,
-    tags: ["React", "HTML", "CSS", "TypeScript", "Firebase"],
+    tags: ["React", "HTML", "CSS", "TypeScript", "Firebase", "Cloud Run"],
     githubURL: "https://github.com/adbhati05/Web-Apps/tree/main/Archive",
   },
   {
@@ -87,6 +88,16 @@ const projects = [
     tags: ["JavaScript", "Node.js", "SQLite", "Gemini API", "Google Maps API", "Google Places"],
     githubURL: "https://github.com/ricky-he2006/hackio",
     url: "https://youtu.be/sB9m9ZyX40I?si=59EZ0DDJmLrY3f37",
+  },
+  {
+    id: 8,
+    name: "Cite Columbus",
+    description: "RAG-powered search app that answers plain-English questions about the city of Columbus, citing public records and keeping official sources separate from resident opinions on Reddit.",
+    details: "",
+    image: CiteColumbus,
+    tags: ["Python", "FastAPI", "Elasticsearch", "Ollama", "React", "TypeScript", "Docker"],
+    githubURL: "https://github.com/jalenfran/capstone.git",
+    url: "",
   }
 ];
 

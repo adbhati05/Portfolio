@@ -7,8 +7,8 @@ import ImageReveal from "./ImageReveal";
 
 // Stats shown under the description. Each number counts up from 0 once scrolled into view.
 const stats = [
-  { value: 14, suffix: "", label: "Courses Completed" },
-  { value: 5, suffix: "", label: "Major Projects" },
+  { value: 17, suffix: "", label: "Courses Completed" },
+  { value: 6, suffix: "", label: "Major Projects" },
   { value: 1, suffix: "x", label: "Hackathon Finalist" },
 ];
 
