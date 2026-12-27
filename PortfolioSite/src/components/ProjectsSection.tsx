@@ -56,7 +56,7 @@ const projects = [
     details: "",
     image: Archive,
     tags: ["React", "HTML", "CSS", "TypeScript", "Firebase", "Cloud Run"],
-    githubURL: "https://github.com/adbhati05/Web-Apps/tree/main/Archive",
+    githubURL: "",
   },
   {
     id: 5,
